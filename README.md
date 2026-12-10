@@ -27,7 +27,7 @@ brew install lemonfiber/tap/lemonfiber
 
 No lemonfiber release publishes to this tap. Every release ships a shell
 installer and an archive per platform instead:
-[Install lemonfiber](https://docs.lemonfiber.app/start/install/) explains both.
+[Install lemonfiber](https://lemonfiber.app/docs/start/install) explains both.
 
 ## How this tap works
 
